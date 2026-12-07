@@ -4,7 +4,7 @@ A product analytics dashboard built with Angular. It runs entirely in the browse
 generator stands in for a warehouse, so every KPI, chart, table row and CSV export is computed from
 the same deterministic dataset with no server to run.
 
-Live demo: https://meridian-analytics.vercel.app
+Live demo: https://meridian-analytics-beta.vercel.app
 
 ## What is in it
 
