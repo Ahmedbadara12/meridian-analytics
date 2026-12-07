@@ -1,0 +1,13 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<main id="main">
+  <router-outlet />
+</main>
+
+@if (toast.message(); as message) {
+  <div class="toast" role="status" aria-live="polite">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m5 13 4 4L19 7" />
+    </svg>
+    <span>{{ message }}</span>
+  </div>
+}
